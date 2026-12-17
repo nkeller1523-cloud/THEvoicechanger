@@ -1,0 +1,7 @@
+numpy
+scipy
+sounddevice
+soundfile
+customtkinter
+keyboard
+tkinterdnd2
