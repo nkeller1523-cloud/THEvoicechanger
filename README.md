@@ -1,7 +1,7 @@
 free voice changer and soundboard and breathing thing for windows that i made with claude
 no paywalls no premium voices no account no ads nothing locked its all free
 
-download it here https://github.com/YOURNAME/THEvoicechanger/releases/latest
+and i cant belieave your reading this 
 
 ## what it does
 
